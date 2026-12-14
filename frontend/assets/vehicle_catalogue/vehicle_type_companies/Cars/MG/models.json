@@ -1,0 +1,23 @@
+
+{
+  "manufacturerId": "mg",
+  "manufacturerName": "MG",
+  "vehicleType": "cars",
+  "models": [
+    {
+      "id": "mg-4-ev",
+      "name": "MG 4 EV",
+      "image": "mg_4ev.jpg"
+    },
+    {
+      "id": "mg-comet-ev",
+      "name": "MG Comet EV",
+      "image": "mg_cometev.webp"
+    },
+    {
+      "id": "mg-cyberster",
+      "name": "MG Cyberster",
+      "image": "mg_cyberster.jpg"
+    }
+  ]
+}

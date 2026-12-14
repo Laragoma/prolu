@@ -1,0 +1,384 @@
+/* =========================================
+   ADMIN ACTIVITY LOGS PAGE
+========================================= */
+
+.ev-logs-page {
+  width: 100%;
+  min-width: 0;
+  color: #E8F0EB;
+  padding-bottom: 30px;
+}
+
+.ev-logs-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.ev-logs-breadcrumb {
+  color: #91A49B;
+  font-size: 12px;
+  margin: 0 0 9px;
+}
+
+.ev-logs-breadcrumb span {
+  color: #39EF75;
+  padding: 0 6px;
+}
+
+.ev-logs-heading h1 {
+  color: #F2F8F4;
+  font-size: 25px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.ev-logs-subtitle {
+  color: #91A49B;
+  font-size: 13px;
+  margin: 7px 0 0;
+}
+
+.ev-logs-heading-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #39EF75;
+  background: rgba(0, 255, 136, 0.09);
+  border: 1px solid rgba(0, 255, 136, 0.19);
+  border-radius: 13px;
+}
+
+.ev-logs-demo-notice {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px 14px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(57, 239, 117, 0.16);
+  border-radius: 9px;
+  background: rgba(57, 239, 117, 0.045);
+  color: #A5B5AC;
+  font-size: 12px;
+  line-height: 1.45;
+}
+
+.ev-logs-demo-notice > span:first-child {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #39EF75;
+  box-shadow: 0 0 9px rgba(57, 239, 117, 0.65);
+}
+
+.ev-logs-demo-notice > :not(:first-child) {
+  flex: 1;
+  min-width: 0;
+  white-space: normal;
+}
+
+/* =========================================
+   ACTIVITY LOGS PANEL & TOOLBAR
+========================================= */
+
+.ev-logs-panel {
+  background: rgba(12, 35, 26, 0.85);
+  border: 1px solid rgba(130, 180, 150, 0.14);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.ev-logs-panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 20px 21px;
+}
+
+.ev-logs-panel-heading h2 {
+  color: #F2F8F4;
+  font-size: 16px;
+  font-weight: 650;
+  margin: 0;
+}
+
+.ev-logs-panel-heading p {
+  color: #91A49B;
+  font-size: 12px;
+  margin: 6px 0 0;
+}
+
+.ev-logs-count {
+  color: #39EF75;
+  background: rgba(57, 239, 117, 0.09);
+  border: 1px solid rgba(57, 239, 117, 0.15);
+  border-radius: 20px;
+  padding: 6px 11px;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.ev-logs-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 21px 17px;
+}
+
+.ev-logs-search {
+  flex: 1;
+  min-width: 0;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  background: #081F17;
+  border: 1px solid rgba(130, 180, 150, 0.16);
+  border-radius: 9px;
+  color: #82988B;
+}
+
+.ev-logs-search:focus-within {
+  border-color: rgba(57, 239, 117, 0.55);
+}
+
+.ev-logs-search input {
+  width: 100%;
+  min-width: 0;
+  outline: none;
+  border: none;
+  background: transparent;
+  color: #E8F0EB;
+  font-size: 12px;
+}
+
+.ev-logs-search input::placeholder {
+  color: #71877B;
+}
+
+.ev-logs-filter {
+  height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  background: #081F17;
+  border: 1px solid rgba(130, 180, 150, 0.16);
+  border-radius: 9px;
+  color: #91A49B;
+}
+
+.ev-logs-filter select {
+  min-width: 115px;
+  outline: none;
+  border: none;
+  background: transparent;
+  color: #DCE9E0;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ev-logs-filter option {
+  background: #10251E;
+  color: #E8F0EB;
+}
+
+/* =========================================
+   TABLE & INDICATORS
+========================================= */
+
+.ev-logs-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.ev-logs-table {
+  width: 100%;
+  min-width: 880px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.ev-logs-table thead {
+  background: rgba(5, 24, 17, 0.72);
+}
+
+.ev-logs-table th {
+  padding: 13px 15px;
+  color: #82988B;
+  font-size: 10px;
+  font-weight: 650;
+  letter-spacing: 0.55px;
+  white-space: nowrap;
+  border-top: 1px solid rgba(130, 180, 150, 0.09);
+  border-bottom: 1px solid rgba(130, 180, 150, 0.12);
+}
+
+.ev-logs-table td {
+  padding: 14px 15px;
+  color: #B9C9BF;
+  font-size: 11px;
+  white-space: nowrap;
+  border-bottom: 1px solid rgba(130, 180, 150, 0.09);
+}
+
+.ev-logs-table tbody tr {
+  transition: background 0.18s;
+}
+
+.ev-logs-table tbody tr:hover {
+  background: rgba(57, 239, 117, 0.035);
+}
+
+.ev-logs-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.ev-log-desc {
+  color: #E8F0EB;
+  font-weight: 550;
+}
+
+.ev-log-actor {
+  color: #DCE9E0;
+  font-weight: 550;
+}
+
+.ev-log-action {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 9px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.ev-log-action.create {
+  color: #39EF75;
+  background: rgba(57, 239, 117, 0.1);
+}
+
+.ev-log-action.update {
+  color: #54B9FF;
+  background: rgba(84, 185, 255, 0.12);
+}
+
+.ev-log-action.delete {
+  color: #FF7777;
+  background: rgba(255, 119, 119, 0.12);
+}
+
+.ev-log-action.status_change {
+  color: #FFB45C;
+  background: rgba(255, 180, 92, 0.12);
+}
+
+.ev-log-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.ev-log-status > span {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.ev-log-status.success {
+  color: #39EF75;
+  background: rgba(57, 239, 117, 0.09);
+}
+
+.ev-log-status.success > span {
+  background: #39EF75;
+}
+
+.ev-log-status.pending {
+  color: #FFB45C;
+  background: rgba(255, 180, 92, 0.09);
+}
+
+.ev-log-status.pending > span {
+  background: #FFB45C;
+}
+
+.ev-log-status.failed {
+  color: #FF7777;
+  background: rgba(255, 119, 119, 0.09);
+}
+
+.ev-log-status.failed > span {
+  background: #FF7777;
+}
+
+/* Empty state */
+
+.ev-logs-empty {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: #82988B;
+}
+
+.ev-logs-empty strong {
+  color: #DCE9E0;
+  font-size: 13px;
+}
+
+.ev-logs-empty span {
+  font-size: 11px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 767px) {
+  .ev-logs-heading h1 {
+    font-size: 21px;
+  }
+
+  .ev-logs-heading-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .ev-logs-panel-heading {
+    padding: 16px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .ev-logs-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0 16px 15px;
+  }
+
+  .ev-logs-search,
+  .ev-logs-filter {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .ev-logs-filter select {
+    flex: 1;
+  }
+}

@@ -1,0 +1,262 @@
+
+saas-project/
+│
+├── .expo/                                      # Expo development and generated configuration files
+│   ├── README.md                               # Expo generated folder information
+│   ├── devices.json                            # Connected development device information
+│   └── web/
+│       └── cache/
+│           └── production/
+│               └── images/
+│                   └── favicon/
+│                       └── favicon-a4e030697a7571b3e95d31860e4da55d2f98e5e861e2b55e414f45a8556828ba-contain-transparent/
+│                           └── favicon-48.png  # Generated web favicon cache
+│
+├── Admin/                                      # Separate Admin web application (React + TypeScript + Vite)
+│   ├── .gitignore                              # Admin-specific Git ignore rules
+│   ├── README.md                               # Admin application documentation
+│   ├── eslint.config.js                        # ESLint code quality configuration
+│   ├── index.html                              # Admin web application HTML entry point
+│   ├── node_modules/                           # Installed Admin application dependencies
+│   ├── package.json                            # Admin dependencies and execution scripts
+│   ├── package-lock.json                       # Locked Admin dependency versions
+│   ├── public/
+│   │   ├── favicon.svg                         # Admin browser favicon
+│   │   └── icons.svg                           # Shared SVG icon assets
+│   ├── src/
+│   │   ├── App.css                             # Main Admin application styling
+│   │   ├── App.tsx                             # Admin application routing and main component
+│   │   ├── assets/
+│   │   │   ├── hero.png                        # Admin hero image
+│   │   │   ├── react.svg                       # React logo asset
+│   │   │   └── vite.svg                        # Vite logo asset
+│   │   ├── components/
+│   │   │   ├── Header.tsx                      # Admin dashboard header and top navigation
+│   │   │   ├── MobileMenu.tsx                  # Responsive mobile navigation menu
+│   │   │   └── Sidebar.tsx                     # Admin sidebar and module navigation
+│   │   ├── layouts/
+│   │   │   └── admin_layout.tsx                # Shared Admin dashboard layout
+│   │   ├── main.tsx                            # React application rendering entry point
+│   │   ├── pages/
+│   │   │   ├── admin_dashboard.tsx             # Admin dashboard overview and statistics
+│   │   │   ├── admin_login.tsx                 # Admin authentication and login page
+│   │   │   ├── driver.tsx                      # Driver management page
+│   │   │   ├── suppliers.tsx                   # Supplier management page
+│   │   │   └── users.tsx                       # User management, listing and user actions
+│   │   └── styles/
+│   │       ├── admin_dashboard.css             # Admin dashboard styling
+│   │       ├── admin_login.css                 # Admin login page styling
+│   │       ├── driver.css                      # Driver management styling
+│   │       ├── global.css                      # Global application styles
+│   │       ├── responsive.css                  # Responsive and mobile styling
+│   │       ├── suppliers.css                   # Supplier management styling
+│   │       └── users.css                       # User management styling
+│   ├── tsconfig.app.json                       # TypeScript application configuration
+│   ├── tsconfig.json                           # Main Admin TypeScript configuration
+│   ├── tsconfig.node.json                      # TypeScript configuration for Node tooling
+│   └── vite.config.ts                          # Vite development and build configuration
+│
+├── app/                                        # Expo Router application routes
+│   │
+│   ├── Driver/                                 # Driver-side application routes
+│   │   ├── (tabs)/
+│   │   │   ├── _layout.tsx                    # Driver bottom-tab navigation configuration
+│   │   │   ├── explore.tsx                     # Driver Explore tab route
+│   │   │   ├── index.tsx                       # Driver Home/Dashboard tab route
+│   │   │   ├── profile.tsx                     # Driver Profile tab route
+│   │   │   └── trips.tsx                       # Driver Trips tab route
+│   │   ├── components/
+│   │   │   └── placeholderscreen.tsx           # Reusable placeholder screen component
+│   │   ├── d_login.tsx                         # Driver login route
+│   │   └── d_registration.tsx                  # Driver registration route
+│   │
+│   ├── Supplier/                              # Supplier-side application routes (currently empty)
+│   │
+│   ├── Users/                                  # User-side application routes
+│   │   ├── (tabs)/
+│   │   │   ├── _layout.tsx                    # User bottom-tab navigation configuration
+│   │   │   ├── book-slot.tsx                   # Book Slot tab route
+│   │   │   ├── driver.tsx                      # Driver-related User tab route
+│   │   │   ├── index.tsx                       # User Home tab route
+│   │   │   ├── shop.tsx                       # Shop tab route
+│   │   │   ├── trips.tsx                       # User Trips tab route
+│   │   │   └── wallet.tsx                      # Wallet tab route
+│   │   │
+│   │   ├── Shop/                               # Shop-related navigation routes
+│   │   │   ├── cart.tsx                        # Shopping cart route
+│   │   │   ├── chargers.tsx                    # Chargers listing route
+│   │   │   ├── checkout.tsx                    # Checkout route
+│   │   │   ├── order-details.tsx               # Individual order details route
+│   │   │   ├── order-history.tsx               # User order history route
+│   │   │   ├── orders.tsx                      # Orders route
+│   │   │   ├── product_details.tsx             # Individual product details route
+│   │   │   └── profile.tsx                     # Shop-related profile route
+│   │   │
+│   │   ├── booking/                            # Charging slot booking routes
+│   │   │   ├── confirmdetails.tsx              # Booking details confirmation route
+│   │   │   ├── paymentmethod.tsx               # Booking payment method selection route
+│   │   │   ├── selectslot.tsx                  # Charging slot selection route
+│   │   │   └── success.tsx                     # Successful booking confirmation route
+│   │   │
+│   │   ├── homescreen.tsx                      # User home screen route
+│   │   │
+│   │   ├── station-details/
+│   │   │   └── [id].tsx                        # Dynamic charging station details route
+│   │   │
+│   │   └── user_profile/                       # User profile and account-related routes
+│   │       ├── add_vehicle.tsx                 # Add vehicle route
+│   │       ├── device-log-in.tsx               # Logged-in devices management route
+│   │       ├── helpsupport.tsx                 # Help and support route
+│   │       ├── logout.tsx                      # User logout route
+│   │       ├── notification.tsx                # Notification management route
+│   │       ├── personal-information.tsx        # Personal information management route
+│   │       ├── premiumplan.tsx                 # Premium membership plan route
+│   │       ├── privacy-security.tsx            # Privacy and security route
+│   │       ├── refer-earn.tsx                  # Referral and rewards route
+│   │       ├── saved-addresses.tsx             # Saved addresses route
+│   │       ├── saved-stations.tsx              # Saved stations route
+│   │       └── settings.tsx                    # User account settings route
+│   │
+│   ├── _layout.tsx                             # Root Expo Router layout and navigation configuration
+│   ├── account-type.tsx                        # Account type selection route
+│   ├── index.tsx                               # Application entry route
+│   ├── login.tsx                               # General user login route
+│   ├── registration.tsx                        # General user registration route
+│   ├── untitle                                  # Unnamed file or route; purpose to be verified
+│   └── welcome.tsx                             # Welcome and application introduction route
+│
+├── assets/                                     # Shared application images and visual assets
+│   ├── android-icon-background.png             # Android adaptive icon background
+│   ├── android-icon-foreground.png              # Android adaptive icon foreground
+│   ├── android-icon-monochrome.png              # Android monochrome application icon
+│   ├── ev-hero.png                             # EV application hero image
+│   ├── favicon.png                             # Application favicon
+│   ├── icon.png                                # Main application icon
+│   ├── shop/                                   # Shop product image assets
+│   │   ├── Comm1/                              # Commercial charger 1 images
+│   │   │   ├── connector.jpg                   # Charger connector image
+│   │   │   ├── dimension.jpg                   # Charger dimensions image
+│   │   │   ├── front.jpg                       # Charger front-view image
+│   │   │   └── side.jpg                        # Charger side-view image
+│   │   ├── Comm2/                              # Commercial charger 2 images
+│   │   │   ├── connector.jpg                   # Charger connector image
+│   │   │   ├── dimension.jpg                   # Charger dimensions image
+│   │   │   ├── front.jpg                       # Charger front-view image
+│   │   │   └── side.jpg                        # Charger side-view image
+│   │   ├── Home1/                              # Home charger 1 images
+│   │   │   ├── connector.jpg                   # Charger connector image
+│   │   │   ├── dimension.jpg                   # Charger dimensions image
+│   │   │   ├── front.jpg                       # Charger front-view image
+│   │   │   └── side.jpg                        # Charger side-view image
+│   │   ├── Home2/                              # Home charger 2 images
+│   │   │   ├── connector.jpg                   # Charger connector image
+│   │   │   ├── dimension.jpg                   # Charger dimensions image
+│   │   │   ├── front.jpg                       # Charger front-view image
+│   │   │   └── side.jpg                        # Charger side-view image
+│   │   └── images.jpg                          # Shared shop product image
+│   └── splash-icon.png                         # Application launch splash icon
+│
+├── src/                                        # Application screen implementations and reusable logic
+│   │
+│   ├── Driver/                                 # Driver-side screen implementations
+│   │   ├── components/                         # Reusable Driver UI components
+│   │   └── screens/
+│   │       ├── HomeScreen.styles.ts            # Driver dashboard screen styles
+│   │       ├── HomeScreen.tsx                  # Driver Home dashboard UI and functionality
+│   │       ├── explorescreen.styles.ts         # Driver Explore screen styles
+│   │       └── explorescreen.tsx               # Driver Explore map and station exploration UI
+│   │
+│   ├── Supplier/                               # Supplier-side screen implementations (currently empty)
+│   │
+│   ├── User/                                   # User-side screen implementations
+│   │   ├── Shop/                               # Shopping and product management screens
+│   │   │   ├── CartScreen.styles.ts            # Shopping cart screen styles
+│   │   │   ├── CartScreen.tsx                  # Cart items and cart management operations
+│   │   │   ├── CategoryTabs.styles.ts          # Product category tab styles
+│   │   │   ├── CategoryTabs.tsx                # Product category navigation component
+│   │   │   ├── CheckoutScreen.styles.ts        # Checkout screen styles
+│   │   │   ├── CheckoutScreen.tsx              # Checkout and order placement interface
+│   │   │   ├── MyOrdersScreen.styles.ts        # My Orders screen styles
+│   │   │   ├── MyOrdersScreen.tsx              # User order listing and order history
+│   │   │   ├── OrderDetailsScreen.styles.ts    # Order details screen styles
+│   │   │   ├── OrderDetailsScreen.tsx          # Displays selected order information
+│   │   │   ├── ProductCard.styles.ts           # Product card component styles
+│   │   │   ├── ProductCard.tsx                 # Reusable product card and product actions
+│   │   │   ├── ProductDetailScreen.styles.ts   # Product details screen styles
+│   │   │   ├── ProductDetailScreen.tsx         # Product information and purchase actions
+│   │   │   ├── ProfileScreen.styles.ts         # Shop profile screen styles
+│   │   │   ├── ProfileScreen.tsx               # Shop-related profile screen
+│   │   │   ├── ShopScreen.styles.ts             # Main Shop screen styles
+│   │   │   ├── ShopScreen.tsx                  # Product catalogue and shopping interface
+│   │   │   ├── context/
+│   │   │   │   ├── CartContext.tsx             # Shared cart state and cart operations
+│   │   │   │   └── OrderContext.tsx            # Shared order state and order management
+│   │   │   └── data/
+│   │   │       └── products.ts                 # Shop product catalogue and product data
+│   │   │
+│   │   ├── booking/                            # Charging station booking screen implementations
+│   │   │   ├── confirm-details.styles.ts      # Booking confirmation screen styles
+│   │   │   ├── confirm-details.tsx            # User and booking details confirmation screen
+│   │   │   ├── payment-method.styles.ts       # Payment method screen styles
+│   │   │   ├── payment-method.tsx             # Booking payment method selection and actions
+│   │   │   ├── select-slot.styles.ts          # Slot selection screen styles
+│   │   │   ├── select-slot.tsx                # Charging station date and time slot selection
+│   │   │   ├── success.styles.ts               # Booking success screen styles
+│   │   │   └── success.tsx                    # Successful booking confirmation screen
+│   │   │
+│   │   ├── screens/
+│   │   │   ├── HomeScreen.tsx                  # Main User Home dashboard screen
+│   │   │   ├── TripsScreen.styles.ts           # User Trips screen styles
+│   │   │   ├── TripsScreen.tsx                 # User trip listing and trip-related interface
+│   │   │   ├── WalletScreen.styles.ts           # Wallet screen styles
+│   │   │   └── WalletScreen.tsx                # User wallet balance and transaction interface
+│   │   │
+│   │   ├── station-details/
+│   │   │   └── [id].tsx                        # Dynamic charging station details screen
+│   │   │
+│   │   └── user_profile/                       # User profile and account management screens
+│   │       ├── AddVehiclescreen.styles.ts      # Add Vehicle screen styles
+│   │       ├── AddVehiclescreen.tsx            # Add and manage user EV vehicle information
+│   │       ├── DeviceLoggedIn.styles.ts        # Logged-in devices screen styles
+│   │       ├── DeviceLoggedInScreen.tsx        # Displays and manages logged-in devices
+│   │       ├── NotificationsScreen.styles.ts   # Notifications screen styles
+│   │       ├── NotificationsScreen.tsx         # User notification management
+│   │       ├── PersonalInformationScreen.styles.ts # Personal information screen styles
+│   │       ├── PersonalInformationScreen.tsx   # View and manage personal account details
+│   │       ├── PrivacySecurityScreen.styles.ts # Privacy and security screen styles
+│   │       ├── PrivacySecurityScreen.tsx       # User privacy and security settings
+│   │       ├── ReferEarnScreen.styles.ts        # Refer and Earn screen styles
+│   │       ├── ReferEarnScreen.tsx              # Referral and rewards functionality
+│   │       ├── SavedAddresses.styles.ts        # Saved addresses screen styles
+│   │       ├── SavedAddressesScreen.tsx        # Manage saved delivery addresses
+│   │       ├── SavedStationsScreen.styles.ts   # Saved stations screen styles
+│   │       ├── SavedStationsScreen.tsx         # View and manage favourite charging stations
+│   │       ├── data/
+│   │       │   ├── addresses.ts                # Saved address data
+│   │       │   └── savedStations.ts            # Saved charging station data
+│   │       ├── helpsupportscreen.styles.ts     # Help and Support screen styles
+│   │       ├── helpsupportscreen.tsx           # User help and support interface
+│   │       ├── logoutscreen.styles.ts          # Logout screen styles
+│   │       ├── logoutscreen.tsx                # User logout and session exit functionality
+│   │       ├── premiumplan.styles.ts           # Premium plan screen styles
+│   │       ├── premiumplanscreen.tsx           # Premium membership plans and benefits
+│   │       ├── settingsscreen.styles.ts        # User settings screen styles
+│   │       └── settingsscreen.tsx              # User account settings and preferences
+│   │
+│   ├── screens/
+│   │   ├── HomeScreen.tsx                      # General Home screen implementation
+│   │   └── WelcomeScreen.tsx                   # Welcome screen implementation
+│   │
+│   └── styles/
+│       ├── trips.styles.ts                     # User Trips screen styling
+│       └── wallet.styles.ts                    # User Wallet screen styling
+│
+├── .gitignore                                  # Root project Git ignore configuration
+├── app.json                                    # Expo application configuration
+├── App.tsx                                     # Main application component entry point
+├── index.ts                                    # Application registration entry point
+├── LICENSE                                     # Project licensing information
+├── package-lock.json                           # Root project locked dependency versions
+├── package.json                                # Root dependencies and execution scripts
+├── README.md                                   # Main EV Connect project documentation
+└── tsconfig.json                               # Root TypeScript compiler configuration

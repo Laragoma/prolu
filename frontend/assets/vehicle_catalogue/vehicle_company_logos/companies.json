@@ -1,0 +1,71 @@
+
+{
+  "companies": [
+    {
+      "id": "tata",
+      "name": "Tata",
+      "logo": "tata_logo.jpg",
+      "vehicleTypes": ["cars", "buses", "trucks"]
+    },
+    {
+      "id": "mg",
+      "name": "MG",
+      "logo": "mg_logo.jpg",
+      "vehicleTypes": ["cars"]
+    },
+    {
+      "id": "mahindra",
+      "name": "Mahindra",
+      "logo": "mahindra_logo.jpg",
+      "vehicleTypes": ["cars", "autos"]
+    },
+    {
+      "id": "bajaj",
+      "name": "Bajaj",
+      "logo": null,
+      "vehicleTypes": ["autos"]
+    },
+    {
+      "id": "raptee",
+      "name": "Raptee",
+      "logo": null,
+      "vehicleTypes": ["bikes"]
+    },
+    {
+      "id": "ultraviolette",
+      "name": "Ultraviolette",
+      "logo": null,
+      "vehicleTypes": ["bikes"]
+    },
+    {
+      "id": "ather",
+      "name": "Ather",
+      "logo": null,
+      "vehicleTypes": ["scooters"]
+    },
+    {
+      "id": "jbm",
+      "name": "JBM",
+      "logo": null,
+      "vehicleTypes": ["buses"]
+    },
+    {
+      "id": "olectra",
+      "name": "Olectra",
+      "logo": null,
+      "vehicleTypes": ["buses"]
+    },
+    {
+      "id": "ashok-leyland",
+      "name": "Ashok Leyland",
+      "logo": null,
+      "vehicleTypes": ["trucks"]
+    },
+    {
+      "id": "eicher",
+      "name": "Eicher",
+      "logo": null,
+      "vehicleTypes": ["trucks"]
+    }
+  ]
+}

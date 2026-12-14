@@ -1,0 +1,53 @@
+
+{
+  "vehicleTypes": [
+    {
+      "id": "cars",
+      "name": "Cars",
+      "subtitle": "Electric cars and SUVs",
+      "image": "car.jpg",
+      "folder": "Cars",
+      "wheelCategory": "4-wheeler"
+    },
+    {
+      "id": "bikes",
+      "name": "Bikes",
+      "subtitle": "Electric bikes",
+      "image": "bike.jpg",
+      "folder": "Bikes",
+      "wheelCategory": "2-wheeler"
+    },
+    {
+      "id": "scooters",
+      "name": "Scooters",
+      "subtitle": "Electric scooters",
+      "image": "scooter.jpg",
+      "folder": "Scooters",
+      "wheelCategory": "2-wheeler"
+    },
+    {
+      "id": "autos",
+      "name": "Autos",
+      "subtitle": "Electric autos",
+      "image": "auto.jpg",
+      "folder": "Autos",
+      "wheelCategory": "3-wheeler"
+    },
+    {
+      "id": "buses",
+      "name": "Buses",
+      "subtitle": "Electric buses",
+      "image": "bus.jpg",
+      "folder": "Buses",
+      "wheelCategory": "4-wheeler"
+    },
+    {
+      "id": "trucks",
+      "name": "Trucks",
+      "subtitle": "Electric trucks",
+      "image": "trucks.jpg",
+      "folder": "Trucks",
+      "wheelCategory": "4-wheeler"
+    }
+  ]
+}

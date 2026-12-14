@@ -1,0 +1,20 @@
+
+{
+  "vehicleType": "bikes",
+  "models": [
+    {
+      "id": "raptee-t30",
+      "manufacturerId": "raptee",
+      "manufacturerName": "Raptee",
+      "name": "Raptee T30",
+      "image": "raptee_t30.jpg"
+    },
+    {
+      "id": "ultraviolette-f77",
+      "manufacturerId": "ultraviolette",
+      "manufacturerName": "Ultraviolette",
+      "name": "Ultraviolette F77",
+      "image": "ultravoilette_f77.jpg"
+    }
+  ]
+}

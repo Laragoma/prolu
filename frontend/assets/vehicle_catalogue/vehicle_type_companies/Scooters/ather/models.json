@@ -1,0 +1,23 @@
+
+{
+  "manufacturerId": "ather",
+  "manufacturerName": "Ather",
+  "vehicleType": "scooters",
+  "models": [
+    {
+      "id": "ather-450s",
+      "name": "Ather 450S",
+      "image": "ather_450s.jpg"
+    },
+    {
+      "id": "ather-450x",
+      "name": "Ather 450X",
+      "image": "ather_450x.jpg"
+    },
+    {
+      "id": "ather-rizta",
+      "name": "Ather Rizta",
+      "image": "ather_rizta.jpg"
+    }
+  ]
+}

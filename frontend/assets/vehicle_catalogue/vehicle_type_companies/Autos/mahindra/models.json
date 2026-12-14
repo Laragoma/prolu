@@ -1,0 +1,13 @@
+
+{
+  "manufacturerId": "mahindra",
+  "manufacturerName": "Mahindra",
+  "vehicleType": "autos",
+  "models": [
+    {
+      "id": "mahindra-treo",
+      "name": "Mahindra Treo",
+      "image": "mahindra_treo.jpg"
+    }
+  ]
+}

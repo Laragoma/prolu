@@ -1,0 +1,13 @@
+
+{
+  "manufacturerId": "olectra",
+  "manufacturerName": "Olectra",
+  "vehicleType": "buses",
+  "models": [
+    {
+      "id": "olectra-ix",
+      "name": "Olectra iX",
+      "image": "olectra_ix.jpg"
+    }
+  ]
+}

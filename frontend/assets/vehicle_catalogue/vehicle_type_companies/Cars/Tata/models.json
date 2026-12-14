@@ -1,0 +1,23 @@
+
+{
+  "manufacturerId": "tata",
+  "manufacturerName": "Tata",
+  "vehicleType": "cars",
+  "models": [
+    {
+      "id": "curvv-ev",
+      "name": "Curvv EV",
+      "image": "curvv_ev.jpg"
+    },
+    {
+      "id": "nexon-ev",
+      "name": "Nexon EV",
+      "image": "nexon_ev.jpg"
+    },
+    {
+      "id": "punch-ev",
+      "name": "Punch EV",
+      "image": "punch_ev.jpg"
+    }
+  ]
+}

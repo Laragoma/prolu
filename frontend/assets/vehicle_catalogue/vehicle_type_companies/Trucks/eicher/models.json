@@ -1,0 +1,13 @@
+
+{
+  "manufacturerId": "eicher",
+  "manufacturerName": "Eicher",
+  "vehicleType": "trucks",
+  "models": [
+    {
+      "id": "eicher-pro-x",
+      "name": "Eicher Pro X",
+      "image": "eicher_pro_x.jpg"
+    }
+  ]
+}

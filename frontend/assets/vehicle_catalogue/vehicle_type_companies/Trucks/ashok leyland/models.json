@@ -1,0 +1,13 @@
+
+{
+  "manufacturerId": "ashok-leyland",
+  "manufacturerName": "Ashok Leyland",
+  "vehicleType": "trucks",
+  "models": [
+    {
+      "id": "ashok-leyland-dost",
+      "name": "Ashok Leyland Dost",
+      "image": "ashokleyland_dost.jpg"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+
+{
+  "manufacturerId": "tata",
+  "manufacturerName": "Tata",
+  "vehicleType": "buses",
+  "models": [
+    {
+      "id": "tata-starbus-ev-412",
+      "name": "Tata Starbus EV 4/12",
+      "image": "tata-starbus-ev-412.jpg"
+    }
+  ]
+}

@@ -1,0 +1,1419 @@
+
+/* ========================================
+   EVCONNECT CHARGING SESSIONS
+   DARK GREEN COLOUR SYSTEM
+   ======================================== */
+
+.cs-page {
+  --cs-background: #0b201b;
+  --cs-surface: #103326;
+  --cs-surface-dark: #0e261e;
+  --cs-border: #204535;
+
+  --cs-primary: #4ade80;
+  --cs-primary-hover: #86efac;
+
+  --cs-text: #e5f5ee;
+  --cs-muted: #91afa2;
+
+  --cs-blue: #93c5fd;
+  --cs-red: #fca5a5;
+  --cs-gray: #cbd5e1;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 100vh;
+
+  padding: 28px;
+
+  background: var(--cs-background);
+  color: var(--cs-text);
+
+  font-family: Inter, Arial, sans-serif;
+  color-scheme: dark;
+}
+
+.cs-page,
+.cs-page * {
+  box-sizing: border-box;
+}
+
+.cs-page button,
+.cs-page input,
+.cs-page select {
+  font-family: inherit;
+}
+
+.cs-page button {
+  cursor: pointer;
+}
+
+.cs-page button:focus-visible,
+.cs-page input:focus-visible,
+.cs-page select:focus-visible {
+  outline: 2px solid var(--cs-primary);
+  outline-offset: 3px;
+}
+
+/* ========================================
+   PAGE HEADER
+   ======================================== */
+
+.cs-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.cs-heading-with-back {
+  display: flex;
+  align-items: center;
+
+  gap: 16px;
+  min-width: 0;
+}
+
+.cs-heading-group {
+  display: flex;
+  flex-direction: column;
+
+  gap: 9px;
+  min-width: 0;
+}
+
+.cs-page-header h1 {
+  margin: 0;
+
+  color: var(--cs-text);
+
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: -0.7px;
+  line-height: 1.3;
+}
+
+.cs-page-description {
+  margin: 0;
+
+  color: var(--cs-muted);
+
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* ========================================
+   PROFESSIONAL BACK ARROW BUTTON
+   ======================================== */
+
+.cs-back-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+  padding: 0;
+
+  flex-shrink: 0;
+
+  background: var(--cs-surface);
+  color: var(--cs-primary);
+
+  border: 1px solid #315c45;
+  border-radius: 10px;
+
+  cursor: pointer;
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.cs-back-button:hover {
+  background: #1a4532;
+
+  border-color: var(--cs-primary);
+  color: var(--cs-primary-hover);
+
+  box-shadow:
+    0 4px 12px rgba(74, 222, 128, 0.12);
+}
+
+.cs-back-button svg {
+  transition: transform 0.2s ease;
+}
+
+.cs-back-button:hover svg {
+  transform: translateX(-3px);
+}
+
+.cs-back-button:active {
+  background: #204535;
+}
+
+/* ========================================
+   NAVIGATION DROPDOWN
+   ======================================== */
+
+.cs-view-dropdown {
+  min-width: 205px;
+  height: 44px;
+
+  padding: 0 16px;
+
+  border: 1px solid var(--cs-border);
+  border-radius: 8px;
+
+  background: var(--cs-surface);
+  color: var(--cs-text);
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: border-color 0.2s ease;
+}
+
+.cs-view-dropdown:hover {
+  border-color: var(--cs-primary);
+}
+
+.cs-page select option {
+  background: var(--cs-surface-dark);
+  color: var(--cs-text);
+}
+
+/* ========================================
+   SUMMARY CARDS
+   ======================================== */
+
+.cs-summary-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(6, minmax(0, 1fr));
+
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.cs-summary-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  min-width: 0;
+  min-height: 128px;
+
+  padding: 20px 12px;
+  gap: 13px;
+
+  text-align: center;
+
+  background: var(--cs-surface);
+  border: 1px solid var(--cs-border);
+  border-radius: 12px;
+
+  color: var(--cs-text);
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.cs-summary-card:hover {
+  background: #153d2d;
+  border-color: #3c7957;
+
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 5px 18px rgba(0, 0, 0, 0.14);
+}
+
+.cs-summary-selected {
+  border-color: var(--cs-primary);
+  background: #153d2d;
+
+  box-shadow:
+    inset 0 0 0 1px
+    rgba(74, 222, 128, 0.2);
+}
+
+.cs-summary-label {
+  display: block;
+
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
+
+  color: var(--cs-muted);
+  text-align: center;
+}
+
+.cs-value {
+  display: block;
+
+  font-size: 29px;
+  font-weight: 700;
+  line-height: 1.25;
+
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.cs-value-neutral {
+  color: var(--cs-text);
+}
+
+.cs-value-green {
+  color: var(--cs-primary);
+}
+
+.cs-value-blue {
+  color: var(--cs-blue);
+}
+
+.cs-value-red {
+  color: var(--cs-red);
+}
+
+.cs-value-gray {
+  color: var(--cs-gray);
+}
+
+/* ========================================
+   MAIN CONTENT PANEL
+   ======================================== */
+
+.cs-content-panel {
+  width: 100%;
+  min-width: 0;
+  padding: 24px;
+
+  background: var(--cs-surface);
+
+  border: 1px solid var(--cs-border);
+  border-radius: 12px;
+}
+
+.cs-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.cs-section-heading h2 {
+  margin: 0;
+
+  color: var(--cs-text);
+
+  font-size: 21px;
+  font-weight: 650;
+  letter-spacing: -0.3px;
+}
+
+/* ========================================
+   FILTER BAR
+   ======================================== */
+
+.cs-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+/* Search sessions */
+
+.cs-search {
+  display: flex;
+  align-items: center;
+
+  flex: 1 1 280px;
+
+  min-width: 180px;
+  height: 42px;
+
+  padding: 0 12px;
+  gap: 10px;
+
+  background: var(--cs-surface-dark);
+
+  border: 1px solid var(--cs-border);
+  border-radius: 7px;
+
+  color: var(--cs-muted);
+}
+
+.cs-search:focus-within {
+  border-color: var(--cs-primary);
+}
+
+.cs-search svg {
+  flex-shrink: 0;
+}
+
+.cs-search input {
+  width: 100%;
+  min-width: 0;
+
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+  color: var(--cs-text);
+
+  font-size: 13px;
+}
+
+.cs-search input:focus-visible {
+  outline: none;
+}
+
+.cs-search input::placeholder {
+  color: var(--cs-muted);
+}
+
+/* ========================================
+   STATION AND STATUS DROPDOWNS
+   ======================================== */
+
+.cs-filter-dropdown-wrapper {
+  position: relative;
+
+  min-width: 160px;
+  flex: 0 1 170px;
+}
+
+.cs-filter-select {
+  appearance: none;
+  -webkit-appearance: none;
+
+  width: 100%;
+  height: 42px;
+
+  padding: 0 34px 0 12px;
+
+  background: var(--cs-surface-dark);
+
+  border: 1px solid var(--cs-border);
+  border-radius: 7px;
+
+  color: var(--cs-text);
+
+  font-size: 13px;
+  font-weight: 400;
+
+  cursor: pointer;
+}
+
+/* Keep the filter field blank by default.
+   All Stations and All Status remain
+   visible inside their option lists. */
+
+.cs-blank-filter-cover {
+  position: absolute;
+
+  top: 3px;
+  bottom: 3px;
+  left: 8px;
+  right: 30px;
+
+  background: var(--cs-surface-dark);
+
+  pointer-events: none;
+}
+
+/* Dropdown arrow */
+
+.cs-filter-dropdown-wrapper::after {
+  content: "";
+
+  position: absolute;
+
+  right: 15px;
+  top: 16px;
+
+  width: 7px;
+  height: 7px;
+
+  border-right: 1.5px solid var(--cs-text);
+  border-bottom: 1.5px solid var(--cs-text);
+
+  transform: rotate(45deg);
+
+  pointer-events: none;
+}
+
+.cs-filter-select option {
+  color: var(--cs-text);
+  background: var(--cs-surface-dark);
+
+  font-size: 13px;
+}
+
+.cs-filter-select:hover {
+  border-color: #3c7957;
+}
+
+.cs-filter-select:focus {
+  border-color: var(--cs-primary);
+}
+
+/* ========================================
+   DATE FILTER
+   ======================================== */
+
+.cs-date-input {
+  min-width: 145px;
+  height: 42px;
+
+  padding: 0 12px;
+
+  background: var(--cs-surface-dark);
+
+  border: 1px solid var(--cs-border);
+  border-radius: 7px;
+
+  color: var(--cs-text);
+
+  font-size: 12px;
+
+  outline: none;
+  cursor: pointer;
+}
+
+.cs-date-input:hover {
+  border-color: #3c7957;
+}
+
+.cs-date-input:focus {
+  border-color: var(--cs-primary);
+}
+
+/* ========================================
+   REFRESH BUTTON
+   ======================================== */
+
+.cs-refresh-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  flex-shrink: 0;
+  padding: 0;
+
+  background: var(--cs-surface-dark);
+
+  border: 1px solid var(--cs-border);
+  border-radius: 7px;
+
+  color: var(--cs-primary);
+
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.cs-refresh-button:hover {
+  background: rgba(74, 222, 128, 0.12);
+
+  border-color: var(--cs-primary);
+}
+
+.cs-refresh-button svg {
+  transition: transform 0.25s ease;
+}
+
+.cs-refresh-button:hover svg {
+  transform: rotate(35deg);
+}
+
+.cs-refresh-button:active svg {
+  transform: rotate(180deg);
+}
+
+/* ========================================
+   TABLE
+   ======================================== */
+
+.cs-table-wrapper {
+  width: 100%;
+
+  overflow-x: auto;
+
+  border: 1px solid var(--cs-border);
+  border-radius: 9px;
+}
+
+.cs-table {
+  width: 100%;
+  min-width: 850px;
+
+  border-collapse: collapse;
+
+  text-align: left;
+}
+
+.cs-table thead {
+  background: var(--cs-surface-dark);
+}
+
+.cs-table th {
+  padding: 16px 15px;
+
+  border-bottom:
+    1px solid var(--cs-border);
+
+  color: var(--cs-muted);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.cs-table td {
+  padding: 17px 15px;
+
+  border-bottom:
+    1px solid var(--cs-border);
+
+  color: var(--cs-text);
+
+  font-size: 13px;
+  line-height: 1.5;
+
+  vertical-align: middle;
+}
+
+.cs-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.cs-table tbody tr:not(.cs-expanded-row):hover {
+  background: rgba(74, 222, 128, 0.035);
+}
+
+.cs-table .cs-session-id {
+  color: var(--cs-primary);
+
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.cs-cell-stack {
+  display: flex;
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+.cs-cell-stack strong {
+  color: var(--cs-text);
+
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.cs-cell-stack span {
+  color: var(--cs-muted);
+
+  font-size: 11px;
+}
+
+.cs-table-footer {
+  margin-top: 18px;
+
+  font-size: 12px;
+
+  color: var(--cs-muted);
+}
+
+.cs-table .cs-empty,
+.cs-empty {
+  padding: 45px 20px;
+
+  text-align: center;
+
+  color: var(--cs-muted);
+
+  font-size: 14px;
+}
+
+.cs-selected-row {
+  background: rgba(74, 222, 128, 0.07);
+}
+
+.cs-table .cs-expanded-row > td {
+  padding: 15px;
+
+  background: var(--cs-surface-dark);
+}
+
+/* ========================================
+   STATUS BADGES
+   ======================================== */
+
+.cs-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+  padding: 6px 10px;
+
+  border: 1px solid transparent;
+  border-radius: 20px;
+
+  font-size: 11px;
+  font-weight: 600;
+
+  white-space: nowrap;
+}
+
+.cs-status-dot {
+  width: 6px;
+  height: 6px;
+
+  flex-shrink: 0;
+
+  border-radius: 50%;
+
+  background: currentColor;
+}
+
+/* Charging - Green */
+
+.cs-status-charging {
+  background: rgba(74, 222, 128, 0.1);
+
+  color: #4ade80;
+
+  border-color:
+    rgba(74, 222, 128, 0.2);
+}
+
+/* Completed - Blue */
+
+.cs-status-completed {
+  background: rgba(96, 165, 250, 0.1);
+
+  color: #93c5fd;
+
+  border-color:
+    rgba(96, 165, 250, 0.2);
+}
+
+/* Failed - Red */
+
+.cs-status-failed {
+  background: rgba(248, 113, 113, 0.1);
+
+  color: #fca5a5;
+
+  border-color:
+    rgba(248, 113, 113, 0.2);
+}
+
+/* Cancelled - Neutral Grey */
+
+.cs-status-cancelled {
+  background: rgba(156, 163, 175, 0.1);
+
+  color: #cbd5e1;
+
+  border-color:
+    rgba(156, 163, 175, 0.2);
+}
+
+/* ========================================
+   BUTTONS
+   ======================================== */
+
+.cs-view-button {
+  padding: 7px 14px;
+
+  border:
+    1px solid rgba(74, 222, 128, 0.3);
+
+  border-radius: 6px;
+
+  background: rgba(74, 222, 128, 0.08);
+
+  color: var(--cs-primary);
+
+  font-size: 12px;
+  font-weight: 600;
+
+  transition: all 0.2s ease;
+}
+
+.cs-view-button:hover {
+  background: rgba(74, 222, 128, 0.16);
+
+  border-color: var(--cs-primary);
+}
+
+.cs-primary-button,
+.cs-export-button {
+  padding: 11px 18px;
+
+  border: 1px solid var(--cs-primary);
+  border-radius: 7px;
+
+  background: var(--cs-primary);
+  color: #0b201b;
+
+  font-size: 12px;
+  font-weight: 700;
+
+  transition: all 0.2s ease;
+}
+
+.cs-primary-button:hover,
+.cs-export-button:hover {
+  background: var(--cs-primary-hover);
+
+  border-color: var(--cs-primary-hover);
+}
+
+.cs-full-button {
+  width: 100%;
+  margin-top: 18px;
+}
+
+.cs-close-button {
+  width: 32px;
+  height: 32px;
+
+  padding: 0;
+
+  border: 1px solid var(--cs-border);
+  border-radius: 6px;
+
+  background: transparent;
+  color: var(--cs-muted);
+
+  font-size: 24px;
+  line-height: 1;
+}
+
+.cs-close-button:hover {
+  color: var(--cs-text);
+  background: var(--cs-surface);
+}
+
+/* ========================================
+   SESSION DETAILS
+   ======================================== */
+
+.cs-details-panel {
+  padding: 22px;
+
+  border: 1px solid var(--cs-border);
+  border-radius: 10px;
+
+  background: var(--cs-surface-dark);
+}
+
+.cs-details-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.cs-details-heading h3 {
+  margin: 0 0 5px;
+
+  font-size: 19px;
+
+  color: var(--cs-text);
+}
+
+.cs-details-heading p {
+  margin: 0;
+
+  color: var(--cs-primary);
+
+  font-size: 12px;
+}
+
+.cs-details-actions {
+  display: flex;
+  align-items: center;
+
+  gap: 12px;
+}
+
+.cs-detail-sections {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 16px;
+}
+
+.cs-detail-section {
+  min-width: 0;
+  padding: 18px;
+
+  border: 1px solid var(--cs-border);
+  border-radius: 8px;
+
+  background: var(--cs-surface);
+}
+
+.cs-detail-section h4 {
+  margin: 0 0 18px;
+
+  color: var(--cs-primary);
+
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cs-detail-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 17px;
+}
+
+.cs-detail-item {
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+  gap: 6px;
+}
+
+.cs-detail-item span {
+  font-size: 11px;
+
+  color: var(--cs-muted);
+}
+
+.cs-detail-item strong {
+  font-size: 13px;
+  font-weight: 550;
+
+  color: var(--cs-text);
+
+  overflow-wrap: anywhere;
+}
+
+.cs-issue {
+  margin-top: 18px;
+  padding: 15px;
+
+  background: rgba(248, 113, 113, 0.06);
+
+  border:
+    1px solid rgba(248, 113, 113, 0.22);
+
+  border-radius: 7px;
+
+  color: #fca5a5;
+
+  font-size: 13px;
+}
+
+.cs-issue p {
+  margin: 7px 0 0;
+}
+
+.cs-issue-cancelled {
+  background: rgba(156, 163, 175, 0.08);
+
+  border-color:
+    rgba(156, 163, 175, 0.2);
+
+  color: var(--cs-gray);
+}
+
+/* ========================================
+   BATTERY PROGRESS
+   ======================================== */
+
+.cs-battery-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 10px;
+
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.cs-battery-heading span {
+  font-size: 12px;
+
+  color: var(--cs-muted);
+}
+
+.cs-battery-heading strong {
+  font-size: 15px;
+
+  color: var(--cs-primary);
+}
+
+.cs-battery-track {
+  width: 100%;
+  height: 9px;
+
+  margin-bottom: 20px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: #204535;
+}
+
+.cs-battery-fill {
+  height: 100%;
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #16a34a,
+      #4ade80
+    );
+
+  transition: width 0.3s ease;
+}
+
+/* ========================================
+   ACTIVE SESSIONS
+   ======================================== */
+
+.cs-active-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  align-items: start;
+
+  gap: 20px;
+}
+
+.cs-active-card {
+  min-width: 0;
+  padding: 22px;
+
+  background: var(--cs-surface-dark);
+
+  border: 1px solid var(--cs-border);
+  border-radius: 10px;
+}
+
+.cs-active-card-selected {
+  grid-column: 1 / -1;
+
+  border-color: var(--cs-primary);
+}
+
+.cs-active-card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 12px;
+}
+
+.cs-active-card-heading h3 {
+  margin: 0;
+
+  color: var(--cs-primary);
+
+  font-size: 17px;
+}
+
+.cs-active-driver {
+  display: flex;
+  flex-direction: column;
+
+  gap: 6px;
+
+  margin: 22px 0;
+}
+
+.cs-active-driver strong {
+  color: var(--cs-text);
+
+  font-size: 17px;
+}
+
+.cs-active-driver span {
+  color: var(--cs-muted);
+
+  font-size: 13px;
+}
+
+.cs-active-metrics {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 12px;
+  padding: 16px;
+
+  border: 1px solid var(--cs-border);
+  border-radius: 8px;
+
+  background: var(--cs-surface);
+}
+
+.cs-active-metrics .cs-detail-item {
+  text-align: center;
+}
+
+.cs-active-expanded {
+  margin-top: 20px;
+}
+
+/* ========================================
+   ENERGY CONSUMED
+   ======================================== */
+
+.cs-energy-summary {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.cs-energy-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  text-align: center;
+
+  min-height: 120px;
+  padding: 20px;
+  gap: 15px;
+
+  border: 1px solid var(--cs-border);
+  border-radius: 9px;
+
+  background: var(--cs-surface-dark);
+}
+
+.cs-energy-card span {
+  font-size: 13px;
+
+  color: var(--cs-muted);
+}
+
+.cs-energy-card strong {
+  font-size: 27px;
+  font-weight: 700;
+
+  color: var(--cs-primary);
+}
+
+.cs-energy-chart {
+  padding: 24px;
+  margin-bottom: 24px;
+
+  border: 1px solid var(--cs-border);
+  border-radius: 9px;
+
+  background: var(--cs-surface-dark);
+}
+
+.cs-energy-chart h3 {
+  margin: 0 0 25px;
+
+  font-size: 17px;
+
+  color: var(--cs-text);
+}
+
+.cs-chart-row {
+  margin-bottom: 24px;
+}
+
+.cs-chart-row:last-child {
+  margin-bottom: 0;
+}
+
+.cs-chart-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 15px;
+  margin-bottom: 10px;
+
+  font-size: 13px;
+
+  color: var(--cs-muted);
+}
+
+.cs-chart-label strong {
+  color: var(--cs-primary);
+}
+
+.cs-chart-track {
+  width: 100%;
+  height: 12px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: var(--cs-border);
+}
+
+.cs-chart-fill {
+  height: 100%;
+
+  border-radius: 20px;
+
+  background:
+    linear-gradient(
+      90deg,
+      #16a34a,
+      #4ade80
+    );
+
+  transition: width 0.3s ease;
+}
+
+/* ========================================
+   TABLE SCROLLBAR
+   ======================================== */
+
+.cs-table-wrapper::-webkit-scrollbar {
+  height: 7px;
+}
+
+.cs-table-wrapper::-webkit-scrollbar-track {
+  background: var(--cs-surface-dark);
+}
+
+.cs-table-wrapper::-webkit-scrollbar-thumb {
+  background: #315c45;
+
+  border-radius: 10px;
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 1400px) {
+  .cs-summary-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+  .cs-summary-card {
+    min-height: 115px;
+  }
+}
+
+@media (max-width: 1050px) {
+  .cs-page {
+    padding: 20px;
+  }
+
+  .cs-content-panel {
+    padding: 18px;
+  }
+
+  .cs-filters {
+    gap: 10px;
+  }
+
+  .cs-search {
+    flex-basis: 100%;
+  }
+
+  .cs-active-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cs-detail-sections {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .cs-page {
+    padding: 15px;
+  }
+
+  .cs-page-header {
+    flex-wrap: wrap;
+
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  .cs-page-header h1 {
+    font-size: 24px;
+  }
+
+  .cs-page-description {
+    font-size: 12px;
+  }
+
+  .cs-heading-with-back {
+    gap: 12px;
+  }
+
+  .cs-back-button {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 8px;
+  }
+
+  .cs-back-button svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .cs-view-dropdown {
+    min-width: 150px;
+    max-width: 100%;
+  }
+
+  .cs-summary-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .cs-summary-card {
+    min-height: 105px;
+
+    padding: 15px 10px;
+  }
+
+  .cs-summary-label {
+    font-size: 11px;
+  }
+
+  .cs-value {
+    font-size: 24px;
+  }
+
+  .cs-content-panel {
+    padding: 14px;
+  }
+
+  .cs-filter-dropdown-wrapper,
+  .cs-date-input {
+    flex: 1 1 120px;
+    min-width: 0;
+  }
+
+  .cs-section-heading h2 {
+    font-size: 19px;
+  }
+
+  .cs-energy-summary {
+    grid-template-columns: 1fr;
+
+    gap: 12px;
+  }
+
+  .cs-details-panel {
+    padding: 14px;
+  }
+
+  .cs-detail-section {
+    padding: 14px;
+  }
+
+  .cs-active-card {
+    padding: 16px;
+  }
+}
+
+@media (max-width: 420px) {
+  .cs-page-header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .cs-view-dropdown {
+    width: 100%;
+  }
+
+  .cs-detail-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cs-active-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .cs-details-heading {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .cs-value {
+    font-size: 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cs-page *,
+  .cs-page *::before,
+  .cs-page *::after {
+    transition: none;
+    animation: none;
+  }
+
+  .cs-summary-card:hover,
+  .cs-back-button:hover svg,
+  .cs-refresh-button:hover svg,
+  .cs-refresh-button:active svg {
+    transform: none;
+  }
+}

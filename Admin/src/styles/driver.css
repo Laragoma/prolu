@@ -1,0 +1,847 @@
+
+/* ================================
+   DRIVER MANAGEMENT PAGE
+================================ */
+
+.driver-page {
+  width: 100%;
+  min-width: 0;
+  color: #e8f0eb;
+}
+
+.driver-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.driver-page-heading h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.driver-page-heading p {
+  margin: 7px 0 0;
+  color: #91a49b;
+  font-size: 14px;
+}
+
+/* ================================
+   STATISTICS
+================================ */
+
+.driver-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.driver-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  min-width: 0;
+  background: linear-gradient(145deg, #103b2a, #0b2b20);
+  border: 1px solid rgba(57, 239, 117, 0.13);
+  border-radius: 15px;
+}
+
+.driver-stat-icon {
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: #39ef75;
+  background: rgba(57, 239, 117, 0.12);
+  border-radius: 12px;
+}
+
+.driver-stat-icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.driver-stat-icon.trip-icon {
+  color: #68c7ff;
+  background: rgba(104, 199, 255, 0.12);
+}
+
+.driver-stat-icon.pending-icon {
+  color: #f6c85f;
+  background: rgba(246, 200, 95, 0.12);
+}
+
+.driver-stat-card span {
+  color: #a5b5ac;
+  font-size: 12px;
+}
+
+.driver-stat-card h2 {
+  margin: 5px 0 0;
+  font-size: 25px;
+}
+
+/* ================================
+   MAIN CONTENT AND TOOLBAR
+================================ */
+
+.driver-content-card {
+  overflow: hidden;
+  background: #0b211a;
+  border: 1px solid rgba(57, 239, 117, 0.12);
+  border-radius: 16px;
+}
+
+.driver-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 18px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.driver-tabs {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.driver-tab {
+  padding: 10px 14px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: #91a49b;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s ease;
+}
+
+.driver-tab:hover {
+  color: #e8f0eb;
+  background: rgba(57, 239, 117, 0.05);
+}
+
+.driver-tab.active {
+  color: #39ef75;
+  background: rgba(57, 239, 117, 0.1);
+  border-color: rgba(57, 239, 117, 0.25);
+}
+
+.driver-filters {
+  display: flex;
+  gap: 10px;
+}
+
+.driver-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 12px;
+  min-width: 220px;
+  background: #071b15;
+  border: 1px solid #244638;
+  border-radius: 9px;
+  color: #91a49b;
+}
+
+.driver-search input {
+  width: 100%;
+  padding: 10px 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #e8f0eb;
+  font-size: 13px;
+}
+
+.driver-search input::placeholder {
+  color: #71877b;
+}
+
+.driver-filters select {
+  padding: 10px 12px;
+  color: #e8f0eb;
+  background: #071b15;
+  border: 1px solid #244638;
+  border-radius: 9px;
+  outline: none;
+}
+
+.driver-filters select option {
+  background: #0b211a;
+}
+
+/* ================================
+   DRIVER TABLE
+================================ */
+
+.driver-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.driver-table {
+  width: 100%;
+  min-width: 1100px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.driver-table th {
+  padding: 15px 13px;
+  color: #91a49b;
+  background: #0d2a20;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.driver-table td {
+  padding: 15px 13px;
+  color: #d7e4dc;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.055);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.driver-table tbody tr {
+  transition: background 0.2s ease;
+}
+
+.driver-table tbody tr:hover {
+  background: rgba(57, 239, 117, 0.035);
+}
+
+.driver-name-cell,
+.driver-contact-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.driver-name-cell strong {
+  color: #e8f0eb;
+  font-size: 12px;
+}
+
+.driver-name-cell span,
+.driver-contact-cell small {
+  color: #81978c;
+  font-size: 11px;
+}
+
+.driver-contact-cell span {
+  color: #c9d8cf;
+}
+
+.driver-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #f6c85f;
+  font-weight: 600;
+}
+
+/* ================================
+   DRIVER STATUS
+================================ */
+
+.driver-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.driver-status-pending {
+  color: #f6c85f;
+  background: rgba(246, 200, 95, 0.12);
+}
+
+.driver-status-available {
+  color: #39ef75;
+  background: rgba(57, 239, 117, 0.12);
+}
+
+.driver-status-on-trip {
+  color: #68c7ff;
+  background: rgba(104, 199, 255, 0.12);
+}
+
+.driver-status-offline {
+  color: #a5b5ac;
+  background: rgba(165, 181, 172, 0.12);
+}
+
+.driver-status-suspended,
+.driver-status-rejected {
+  color: #ff8585;
+  background: rgba(255, 91, 91, 0.12);
+}
+
+/* ================================
+   TABLE ACTIONS
+================================ */
+
+.driver-actions {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.driver-actions button {
+  width: 29px;
+  height: 29px;
+  display: grid;
+  place-items: center;
+  color: #a5b5ac;
+  background: #122f24;
+  border: 1px solid #254536;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.driver-actions button:hover {
+  color: #39ef75;
+  border-color: #39ef75;
+}
+
+.driver-actions .approve-action {
+  color: #39ef75;
+}
+
+.driver-actions .reject-action {
+  color: #ff8585;
+}
+
+.driver-empty {
+  padding: 35px !important;
+  color: #91a49b !important;
+  text-align: center;
+}
+
+/* ================================
+   PAGINATION
+================================ */
+
+.driver-pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 18px;
+  color: #91a49b;
+  font-size: 12px;
+}
+
+.driver-pagination > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.driver-pagination button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  color: #d7e4dc;
+  background: #122f24;
+  border: 1px solid #254536;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.driver-pagination button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* ================================
+   MODAL
+================================ */
+
+.driver-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(5px);
+}
+
+.driver-modal {
+  width: min(800px, 100%);
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #0b211a;
+  border: 1px solid rgba(57, 239, 117, 0.2);
+  border-radius: 17px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.5);
+}
+
+.driver-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 23px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.driver-modal-header h2 {
+  margin: 0;
+  color: #e8f0eb;
+  font-size: 19px;
+}
+
+.driver-modal-header p {
+  margin: 6px 0 0;
+  color: #91a49b;
+  font-size: 12px;
+}
+
+.driver-modal-header button {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  color: #a5b5ac;
+  background: #143326;
+  border: 1px solid #294b3a;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Modal tabs */
+
+.driver-modal-tabs {
+  display: flex;
+  gap: 8px;
+  padding: 12px 23px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  overflow-x: auto;
+}
+
+.driver-modal-tabs button {
+  padding: 9px 13px;
+  color: #91a49b;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font-size: 12px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.driver-modal-tabs button.active {
+  color: #39ef75;
+  background: rgba(57, 239, 117, 0.1);
+  border-color: rgba(57, 239, 117, 0.25);
+}
+
+/* Modal body */
+
+.driver-modal-body {
+  padding: 22px 23px;
+  overflow-y: auto;
+}
+
+.driver-modal-body h3 {
+  margin: 0 0 16px;
+  color: #39ef75;
+  font-size: 14px;
+}
+
+.driver-detail-grid,
+.driver-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 17px;
+}
+
+.driver-detail-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  min-width: 0;
+}
+
+.driver-detail-grid span {
+  color: #81978c;
+  font-size: 11px;
+}
+
+.driver-detail-grid strong {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #e8f0eb;
+  font-size: 12px;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+/* Vehicle card */
+
+.driver-modal-section {
+  margin-top: 27px;
+}
+
+.driver-vehicle-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  color: #39ef75;
+  background: #102c21;
+  border: 1px solid #254536;
+  border-radius: 10px;
+}
+
+.driver-vehicle-card div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.driver-vehicle-card strong {
+  color: #e8f0eb;
+  font-size: 13px;
+}
+
+.driver-vehicle-card span {
+  color: #91a49b;
+  font-size: 11px;
+}
+
+/* Documents */
+
+.driver-documents {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.driver-documents > div {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px;
+  color: #cbd9d0;
+  background: #102c21;
+  border: 1px solid #254536;
+  border-radius: 9px;
+  font-size: 11px;
+}
+
+.driver-documents svg {
+  flex-shrink: 0;
+  color: #39ef75;
+}
+
+.driver-demo-label {
+  margin-left: auto;
+  color: #91a49b;
+  font-size: 9px;
+}
+
+.driver-note {
+  margin: 10px 0 0;
+  color: #81978c;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+/* Performance */
+
+.driver-performance {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.driver-performance > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 15px 8px;
+  color: #39ef75;
+  background: #102c21;
+  border: 1px solid #254536;
+  border-radius: 10px;
+}
+
+.driver-performance strong {
+  color: #e8f0eb;
+  font-size: 18px;
+}
+
+.driver-performance span {
+  color: #91a49b;
+  font-size: 10px;
+  text-align: center;
+}
+
+/* Trip history */
+
+.driver-trip-list,
+.driver-review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.driver-trip-card,
+.driver-review-card {
+  padding: 15px;
+  background: #102c21;
+  border: 1px solid #254536;
+  border-radius: 10px;
+}
+
+.driver-trip-top,
+.driver-trip-bottom,
+.driver-review-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.driver-trip-top strong,
+.driver-review-top strong {
+  color: #e8f0eb;
+  font-size: 12px;
+}
+
+.trip-status {
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 10px;
+}
+
+.trip-status-completed {
+  color: #39ef75;
+  background: rgba(57, 239, 117, 0.12);
+}
+
+.trip-status-ongoing {
+  color: #68c7ff;
+  background: rgba(104, 199, 255, 0.12);
+}
+
+.trip-status-cancelled {
+  color: #ff8585;
+  background: rgba(255, 91, 91, 0.12);
+}
+
+.driver-trip-card p,
+.driver-review-card p {
+  margin: 11px 0;
+  color: #a5b5ac;
+  font-size: 12px;
+}
+
+.driver-trip-bottom {
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.driver-trip-bottom span {
+  color: #81978c;
+  font-size: 11px;
+}
+
+.driver-trip-bottom strong {
+  color: #39ef75;
+  font-size: 13px;
+}
+
+.driver-review-top span {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #f6c85f;
+  font-size: 12px;
+}
+
+.driver-review-card small {
+  color: #81978c;
+  font-size: 10px;
+}
+
+.driver-empty-message {
+  padding: 25px;
+  color: #91a49b;
+  text-align: center;
+  background: #102c21;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+/* Edit form */
+
+.driver-form-grid label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #a5b5ac;
+  font-size: 11px;
+}
+
+.driver-form-grid input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  color: #e8f0eb;
+  background: #071b15;
+  border: 1px solid #244638;
+  border-radius: 8px;
+  outline: none;
+}
+
+.driver-form-grid input:focus {
+  border-color: #39ef75;
+}
+
+/* Modal footer */
+
+.driver-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 16px 23px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.driver-modal-footer button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.driver-primary-btn {
+  color: #06170f;
+  background: #39ef75;
+  border: 1px solid #39ef75;
+}
+
+.driver-reject-btn {
+  color: #ff8585;
+  background: rgba(255, 91, 91, 0.1);
+  border: 1px solid rgba(255, 91, 91, 0.35);
+}
+
+.driver-secondary-btn {
+  color: #d7e4dc;
+  background: #143326;
+  border: 1px solid #315440;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 1100px) {
+  .driver-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .driver-page-heading h1 {
+    font-size: 22px;
+  }
+
+  .driver-toolbar,
+  .driver-filters {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .driver-search {
+    min-width: 0;
+  }
+
+  .driver-filters select {
+    width: 100%;
+  }
+
+  .driver-stats {
+    gap: 10px;
+  }
+
+  .driver-stat-card {
+    padding: 13px;
+    gap: 10px;
+  }
+
+  .driver-stat-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .driver-stat-card span {
+    font-size: 10px;
+  }
+
+  .driver-stat-card h2 {
+    font-size: 21px;
+  }
+
+  .driver-detail-grid,
+  .driver-form-grid,
+  .driver-documents {
+    grid-template-columns: 1fr;
+  }
+
+  .driver-performance {
+    grid-template-columns: 1fr;
+  }
+
+  .driver-modal-overlay {
+    padding: 10px;
+  }
+
+  .driver-modal {
+    max-height: 94vh;
+  }
+
+  .driver-modal-body {
+    padding: 18px;
+  }
+
+  .driver-modal-footer {
+    padding: 14px 18px;
+  }
+
+  .driver-pagination {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,13 @@
+
+{
+  "manufacturerId": "jbm",
+  "manufacturerName": "JBM",
+  "vehicleType": "buses",
+  "models": [
+    {
+      "id": "jbm-ecolife",
+      "name": "JBM Ecolife",
+      "image": "jbm_ecolife.jpg"
+    }
+  ]
+}

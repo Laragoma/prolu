@@ -1,0 +1,13 @@
+
+{
+  "manufacturerId": "tata",
+  "manufacturerName": "Tata",
+  "vehicleType": "trucks",
+  "models": [
+    {
+      "id": "tata-ace-1000",
+      "name": "Tata Ace 1000",
+      "image": "tata_ace_1000.jpg"
+    }
+  ]
+}

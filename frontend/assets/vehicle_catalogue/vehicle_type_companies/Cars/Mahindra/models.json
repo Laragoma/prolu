@@ -1,0 +1,23 @@
+
+{
+  "manufacturerId": "mahindra",
+  "manufacturerName": "Mahindra",
+  "vehicleType": "cars",
+  "models": [
+    {
+      "id": "mahindra-be-6",
+      "name": "Mahindra BE 6",
+      "image": "Mahindra_be6.jpg"
+    },
+    {
+      "id": "mahindra-xuv400",
+      "name": "Mahindra XUV400",
+      "image": "mahindra_xuv400.jpg"
+    },
+    {
+      "id": "mahindra-xev",
+      "name": "Mahindra XEV",
+      "image": "maindra_xev.jpg"
+    }
+  ]
+}

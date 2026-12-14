@@ -1,0 +1,13 @@
+
+{
+  "manufacturerId": "bajaj",
+  "manufacturerName": "Bajaj",
+  "vehicleType": "autos",
+  "models": [
+    {
+      "id": "bajaj-gogo",
+      "name": "Bajaj GOGO",
+      "image": "bajaj_gogo.jpg"
+    }
+  ]
+}

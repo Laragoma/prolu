@@ -1,0 +1,22 @@
+
+{
+  "manufacturer": "Tata",
+  "category": "4-wheeler",
+  "vehicles": [
+    {
+      "id": "tata-nexon-ev",
+      "model": "Nexon EV",
+      "imageKey": "cars/tata/nexon-ev.jpg"
+    },
+    {
+      "id": "tata-punch-ev",
+      "model": "Punch EV",
+      "imageKey": "cars/tata/punch-ev.jpg"
+    },
+    {
+      "id": "tata-curvv-ev",
+      "model": "Curvv EV",
+      "imageKey": "cars/tata/curvv-ev.jpg"
+    }
+  ]
+}
